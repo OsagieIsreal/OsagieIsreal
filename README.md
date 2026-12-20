@@ -64,7 +64,7 @@
 
 - 🌍 Portfolio: [osagie-isreal-portfolio.vercel.app](https://osagie-isreal-portfolio.vercel.app/)
 - 💼 GitHub: [@OsagieIsreal](https://github.com/OsagieIsreal)
-- ✉️ Email: your-email@example.com
+- ✉️ Email: osagieisreal838@gmail.com
 
 ## ⚡ Fun Fact
 
